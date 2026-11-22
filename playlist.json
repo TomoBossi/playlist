@@ -3828,10 +3828,47 @@
     "title": "Moya",
     "artists": "Godspeed You! Black Emperor",
     "album": "Slow Riot for New Zero Kanada",
-    "src": "https://www.dropbox.com/scl/fi/jg4bn8v1001ux7t1bfcrh/GYBEZKM.flac?rlkey=6yxdj6tmqtqp3yod1m3ncqn9o&dl=0&raw=1",
-    "duration": "00:10:51",
+    "src": "https://www.dropbox.com/scl/fi/od00gdhlkpxbhfkf1xg3i/GYBEZKM_GYBEZKBBF3.flac?rlkey=3l7vtv9gu9sqmm5501er7f3x9&dl=0&raw=1",
+    "end": "00:10:51.6",
     "volume_multiplier": 0.75,
     "art": "2tA6VFMIQuSF3KpXsrulw9_Slow_Riot_for_New_Zero_Kanada.jpg"
+  },
+  "GYBEZKBBF3": {
+    "title": "Blaise Bailey Finnegan III",
+    "artists": "Godspeed You! Black Emperor",
+    "album": "Slow Riot for New Zero Kanada",
+    "src": "https://www.dropbox.com/scl/fi/od00gdhlkpxbhfkf1xg3i/GYBEZKM_GYBEZKBBF3.flac?rlkey=3l7vtv9gu9sqmm5501er7f3x9&dl=0&raw=1",
+    "duration": "00:28:37",
+    "start": "00:10:51.6",
+    "volume_multiplier": 0.75,
+    "art": "2tA6VFMIQuSF3KpXsrulw9_Slow_Riot_for_New_Zero_Kanada.jpg"
+  },
+  "GYBEADBAM": {
+    "title": "Mladic",
+    "artists": "Godspeed You! Black Emperor",
+    "album": "'Allelujah! Don't Bend! Ascend!",
+    "src": "https://www.dropbox.com/scl/fi/ha4tn9nymjeier0pwcstl/GYBEADBAM.mp3?rlkey=91pmmah5p5451rq8v6zsoyc37&dl=0&raw=1",
+    "duration": "00:20:00",
+    "volume_multiplier": 0.75,
+    "art": "allelujah_dont_bend_ascend.jpg"
+  },
+  "GYBEADBAWDLWF": {
+    "title": "We Drift Like Worried Fire",
+    "artists": "Godspeed You! Black Emperor",
+    "album": "'Allelujah! Don't Bend! Ascend!",
+    "src": "https://www.dropbox.com/scl/fi/qh3kosccn24kg4w49d0h5/GYBEADBAWDLWF.mp3?rlkey=fr1vtvugxqz29r6sexmp2oqeu&dl=0&raw=1",
+    "duration": "00:20:07",
+    "volume_multiplier": 0.75,
+    "art": "allelujah_dont_bend_ascend.jpg"
+  },
+  "GYBELTBH": {
+    "title": "Bosses Hang",
+    "artists": "Godspeed You! Black Emperor",
+    "album": "\"Luciferian Towers\"",
+    "src": "https://www.dropbox.com/scl/fi/ioorh9g6qs5u9qevj4jt4/GYBELTBH.mp3?rlkey=xccxmnl83yf0sygn8pjpvxgwy&dl=0&raw=1",
+    "duration": "00:14:45",
+    "volume_multiplier": 0.75,
+    "art": "luciferian_towers.jpg"
   },
   "GYBENTBT": {
     "title": "BABYS IN A THUNDERCLOUD",
@@ -3848,6 +3885,15 @@
     "album": "NO TITLE AS OF 13 FEBRUARY 2024 28,340 DEAD",
     "src": "https://www.dropbox.com/scl/fi/1j224heyb5bt4aubfbkmd/GYBENTRCL.mp3?rlkey=6n298nhj4lwyrgmuz8iye1gta&dl=0&raw=1",
     "duration": "00:13:17",
+    "volume_multiplier": 0.75,
+    "art": "no_title.jpg"
+  },
+  "GYBENTPSTP": {
+    "title": "PALE SPECTATOR TAKES PHOTOGRAPHS",
+    "artists": "Godspeed You! Black Emperor",
+    "album": "NO TITLE AS OF 13 FEBRUARY 2024 28,340 DEAD",
+    "src": "https://www.dropbox.com/scl/fi/k6hy3ei7hi20t216dcld4/GYBENTPSTP.mp3?rlkey=wbxb8npu3rdibg42ucup4alak&dl=0&raw=1",
+    "duration": "00:11:17",
     "volume_multiplier": 0.75,
     "art": "no_title.jpg"
   },
