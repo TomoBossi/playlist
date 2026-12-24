@@ -7402,6 +7402,15 @@
     "volume_multiplier": 0.75,
     "art": "missing.jpg"
   },
+  "MBSPNR": {
+    "title": "二度と戻ることのできない場所 (Bliss - Distant Lands of the Heart)",
+    "artists": "Macroblank",
+    "album": "黒い剣士",
+    "src": "https://www.dropbox.com/scl/fi/e96xzdvj8z76hb84gomgo/MBSPNR.mp3?rlkey=5ffhq6dhzqsbtqiin7sy8xmem&dl=0&raw=1",
+    "duration": "00:05:43",
+    "volume_multiplier": 0.75,
+    "art": "black_swordsman.jpg"
+  },
   "MATOL": {
     "title": "声に出して考える (Peter Pearson - I Need to Chill)",
     "artists": "Macroblank",
@@ -8759,6 +8768,95 @@
     "volume_multiplier": 0.75,
     "art": "adm.jpg"
   },
+  "W96AMV": {
+    "title": "Voyeurism",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "end": "00:02:49.85",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMOX": {
+    "title": "Oxidation",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:13:51.14",
+    "end": "00:17:03.41",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMTH": {
+    "title": "The Halo",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:17:03.42",
+    "end": "00:19:53.17",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMAA": {
+    "title": "As Above",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:19:53.17",
+    "end": "00:22:01.23",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMWH": {
+    "title": "Waiting Hour",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:22:01.24",
+    "end": "00:24:10.07",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMOD": {
+    "title": "O.D.",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:32:05.61",
+    "end": "00:34:49.74",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMOB": {
+    "title": "Objectifying",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:34:49.74",
+    "end": "00:37:47.30",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMSS": {
+    "title": "Simple Steps",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "start": "00:37:47.31",
+    "end": "00:39:48.15",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
+  "W96AMISO": {
+    "title": "ISO",
+    "artists": "Windows96",
+    "album": "A.M.",
+    "src": "https://www.dropbox.com/scl/fi/jlcdigvn6r2cnc6tjp58b/W96AMV_W96AMOX_W96AMTH_W96AMAA_W96AMWH_W96AMOD_W96AMOB_W96AMSS_W96AMISO.mp3?rlkey=ip3notj67ot0t4osze1gibot6&dl=0&raw=1",
+    "duration": "00:42:44",
+    "start": "00:39:48.15",
+    "volume_multiplier": 0.75,
+    "art": "am.jpg"
+  },
   "W96EIWDS": {
     "title": "Deep Swim",
     "artists": "Windows96",
@@ -9353,6 +9451,15 @@
     "duration": "00:04:59",
     "volume_multiplier": 0.75,
     "art": "43RLrtIKjwT1GRl400r5Us_Usual_Unusual.jpg"
+  },
+  "LCOMGN": {
+    "title": "Grace Noir",
+    "artists": "Levent Canseven",
+    "album": "Oye Mizo",
+    "src": "https://www.dropbox.com/scl/fi/4pjhb1uh3ock2wxppep0l/LCOMGN.mp3?rlkey=ezmthqayn844dswtzjf2f0mw2&dl=0&raw=1",
+    "duration": "00:03:30",
+    "volume_multiplier": 0.75,
+    "art": "oye_mizo.jpg"
   },
   "LIGT7BJ": {
     "title": "Balearic Journey",
@@ -11554,6 +11661,33 @@
     "duration": "01:56:41",
     "volume_multiplier": 0.75,
     "art": "silksong.jpg"
+  },
+  "CLHKSSOSPB": {
+    "title": "Pharloom Bay",
+    "artists": "Christopher Larkin",
+    "album": "Hollow Knight: Silksong - Sea of Sorrow OST",
+    "src": "https://www.dropbox.com/scl/fi/ze2qhqfgsmba9to36f6os/CLHKSSOSPB.mp3?rlkey=n9j9gebw0a52gm5yxqvfzseh9&dl=0&raw=1",
+    "duration": "00:01:51",
+    "volume_multiplier": 0.75,
+    "art": "sea_of_sorrow.jpg"
+  },
+  "CLHKSSOSP1": {
+    "title": "Sea of Sorrow Part 1",
+    "artists": "Christopher Larkin",
+    "album": "Hollow Knight: Silksong - Sea of Sorrow OST",
+    "src": "https://www.dropbox.com/scl/fi/x5nd5fw2x5ktsvlrabwbl/CLHKSSOSP1.mp3?rlkey=h5ra4uufnee9igukpghon9pd1&dl=0&raw=1",
+    "duration": "00:01:26",
+    "volume_multiplier": 0.75,
+    "art": "sea_of_sorrow.jpg"
+  },
+  "CLHKSSOSP2": {
+    "title": "Sea of Sorrow Part 2",
+    "artists": "Christopher Larkin",
+    "album": "Hollow Knight: Silksong - Sea of Sorrow OST",
+    "src": "https://www.dropbox.com/scl/fi/83nb6u5obrxzvhip4fmef/CLHKSSOSP2.mp3?rlkey=s7u8f2jszc1obv51zbjxadmq7&dl=0&raw=1",
+    "duration": "00:01:56",
+    "volume_multiplier": 0.75,
+    "art": "sea_of_sorrow.jpg"
   },
   "ACP": {
     "title": "The City of Progress",
@@ -14911,6 +15045,33 @@
     "duration": "00:05:00",
     "volume_multiplier": 0.75,
     "art": "baumaso.jpg"
+  },
+  "LTLTQQU": {
+    "title": "Q’iwanakax-Q’iwsanakax Utjxiwa",
+    "artists": "Los Thuthanaka",
+    "album": "Los Thuthanaka",
+    "src": "https://www.dropbox.com/scl/fi/8hghq8bv202ugei0x260s/LTLTQQU.mp3?rlkey=a12r0xpxmdn61xthq7a1j54k4&dl=0&raw=1",
+    "duration": "00:06:29",
+    "volume_multiplier": 0.40,
+    "art": "los_thuthanaka.jpg"
+  },
+  "LTLTPST": {
+    "title": "Parrandita “Sariri Tunupa”",
+    "artists": "Los Thuthanaka",
+    "album": "Los Thuthanaka",
+    "src": "https://www.dropbox.com/scl/fi/jcil80jg0g8veptf2d4tf/LTLTPST.mp3?rlkey=z64ncdaolyzwaj5tull11dvpk&dl=0&raw=1",
+    "duration": "00:08:58",
+    "volume_multiplier": 0.40,
+    "art": "los_thuthanaka.jpg"
+  },
+  "LTLTSTCS": {
+    "title": "Salay “Titi Ch’iri Siqititi”",
+    "artists": "Los Thuthanaka",
+    "album": "Los Thuthanaka",
+    "src": "https://www.dropbox.com/scl/fi/a9djuebmpsd6i0ad97qgc/LTLTSTCS.mp3?rlkey=4aq0a7rasnhk58j02wljyzp7m&dl=0&raw=1",
+    "duration": "00:08:09",
+    "volume_multiplier": 0.40,
+    "art": "los_thuthanaka.jpg"
   },
   "GKAOWKBH": {
     "title": "Browser History",
