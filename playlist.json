@@ -11009,6 +11009,16 @@
     "volume_multiplier": 0.75,
     "art": "3JWnOMeRNw6PheGdeUBRPS_My_So-Called_Life.jpg"
   },
+  "ZPDIV2": {
+    "title": "Dekalog IV - Part 2",
+    "artists": "Zbigniew Preisner",
+    "album": "Dekalog OST",
+    "src": "https://www.dropbox.com/scl/fi/0pcoie24qij053wmdicin/ZPDIV2.mp3?rlkey=1s9mx9o5l63x5wel7vzdz3ox0&dl=0&raw=1",
+    "start": "00:00:00.25",
+    "end": "00:02:25.25",
+    "volume_multiplier": 0.75,
+    "art": "beksinski_1978.jpg"
+  },
   "ADNN": {
     "title": "Naked",
     "artists": "Andrew Dickson",
