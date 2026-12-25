@@ -2623,6 +2623,33 @@
     "volume_multiplier": 0.75,
     "art": "4tUxQkrduOE8sfgwJ5BI2F_Gorillaz.jpg"
   },
+  "GGSD": {
+    "title": "Dracula",
+    "artists": "Gorillaz",
+    "album": "G-Sides",
+    "src": "https://www.dropbox.com/scl/fi/bsjuzm81ktz7l5k5qcr78/GGSD.mp3?rlkey=j62kdbexa6usu9sflqto2yj4p&dl=0&raw=1",
+    "duration": "00:04:41",
+    "volume_multiplier": 0.75,
+    "art": "g_sides.jpg"
+  },
+  "GGSF": {
+    "title": "Faust",
+    "artists": "Gorillaz",
+    "album": "G-Sides",
+    "src": "https://www.dropbox.com/scl/fi/1yn6szk6y18j6f2dw1pq7/GGSF.mp3?rlkey=lr1svwt8g0b7zdka50hs2mbrh&dl=0&raw=1",
+    "duration": "00:03:51",
+    "volume_multiplier": 0.75,
+    "art": "g_sides.jpg"
+  },
+  "GGSLHSM": {
+    "title": "Left Hand Suzuki Method",
+    "artists": "Gorillaz",
+    "album": "G-Sides",
+    "src": "https://www.dropbox.com/scl/fi/k0z9t7zda40gh2ch4ykap/GGSLHSM.mp3?rlkey=01c2yyzbsrzxuvvdjxuvtmdhy&dl=0&raw=1",
+    "duration": "00:03:13",
+    "volume_multiplier": 0.75,
+    "art": "g_sides.jpg"
+  },
   "GDDKG": {
     "title": "Kids with Guns",
     "artists": "Gorillaz",
@@ -2704,6 +2731,51 @@
     "start": "00:02:01.2",
     "volume_multiplier": 0.75,
     "art": "0bUTHlWbkSQysoM3VsWldT_Demon_Days.jpg"
+  },
+  "GDS68S": {
+    "title": "68 State",
+    "artists": "Gorillaz",
+    "album": "D-Sides",
+    "src": "https://www.dropbox.com/scl/fi/xrae2tutjivh47rb7w5yh/GDS68S.mp3?rlkey=y0963kfs0mmternjqt23xla7m&dl=0&raw=1",
+    "duration": "00:04:49",
+    "volume_multiplier": 0.75,
+    "art": "d_sides.jpg"
+  },
+  "GDSHKT": {
+    "title": "Hongkongaton",
+    "artists": "Gorillaz",
+    "album": "D-Sides",
+    "src": "https://www.dropbox.com/scl/fi/vwm4wkeybgo39rq4jrexj/GDSHKT.mp3?rlkey=61amovz36tsdwor6fmurcj977&dl=0&raw=1",
+    "duration": "00:03:36",
+    "volume_multiplier": 0.75,
+    "art": "d_sides.jpg"
+  },
+  "GDSHK": {
+    "title": "Hong Kong",
+    "artists": "Gorillaz",
+    "album": "D-Sides",
+    "src": "https://www.dropbox.com/scl/fi/oumfhpzjaf3vmjnyydbxr/GDSHK.flac?rlkey=w67eklwgnbqxu84wht9sv5cjy&dl=0&raw=1",
+    "duration": "00:07:15",
+    "volume_multiplier": 0.75,
+    "art": "d_sides.jpg"
+  },
+  "GDSBM": {
+    "title": "Bill Murray",
+    "artists": "Gorillaz",
+    "album": "D-Sides",
+    "src": "https://www.dropbox.com/scl/fi/pdlrorprouxsh7mohedul/GDSBM.mp3?rlkey=mm65vuxa6kjs1f3r8jdwsckzi&dl=0&raw=1",
+    "duration": "00:03:52",
+    "volume_multiplier": 0.75,
+    "art": "d_sides.jpg"
+  },
+  "GDSSOTD": {
+    "title": "Spitting out the Demons",
+    "artists": "Gorillaz",
+    "album": "D-Sides",
+    "src": "https://www.dropbox.com/scl/fi/xcy26umd919xetfo3x4kj/GDSSOTD.mp3?rlkey=2we461nrfjbbi0ddmbi198or9&dl=0&raw=1",
+    "duration": "00:05:10",
+    "volume_multiplier": 0.75,
+    "art": "d_sides.jpg"
   },
   "GPBOI": {
     "title": "Orchestral Intro",
